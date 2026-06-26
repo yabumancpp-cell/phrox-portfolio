@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PHROX DEV — Digital Experiences</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Rajdhani:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- THREE.JS CANVAS BACKGROUND -->
+  <canvas id="bg-canvas"></canvas>
+
+  <!-- ══════════════════════════════ NAVIGATION ══════════════════════════════ -->
+  <nav id="navbar">
+    <div class="nav-inner">
+      <a href="#home" class="nav-logo">
+        <svg class="flame-icon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M12 2C12 2 8 6 8 10C8 12.2 9.1 14 12 14C14.9 14 16 12.2 16 10C16 6 12 2 12 2Z" fill="url(#flameGrad1)"/>
+          <path d="M12 14C12 14 7 16.5 7 20C7 22.2 9.2 24 12 24C14.8 24 17 22.2 17 20C17 16.5 12 14 12 14Z" fill="url(#flameGrad2)"/>
+          <path d="M12 8C12 8 10 10 10 12.5C10 13.9 10.9 15 12 15C13.1 15 14 13.9 14 12.5C14 10 12 8 12 8Z" fill="#00f3ff" opacity="0.8"/>
+          <defs>
+            <linearGradient id="flameGrad1" x1="12" y1="2" x2="12" y2="14" gradientUnits="userSpaceOnUse">
+              <stop offset="0%" stop-color="#ffdd00"/>
+              <stop offset="60%" stop-color="#ff4500"/>
+              <stop offset="100%" stop-color="#cc1100"/>
+            </linearGradient>
+            <linearGradient id="flameGrad2" x1="12" y1="14" x2="12" y2="24" gradientUnits="userSpaceOnUse">
+              <stop offset="0%" stop-color="#ff4500"/>
+              <stop offset="100%" stop-color="#ff1100" stop-opacity="0.6"/>
+            </linearGradient>
+          </defs>
+        </svg>
+        <span class="logo-text">PHROX</span>
+      </a>
+
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#home" class="nav-link active">Home</a></li>
+        <li><a href="#services" class="nav-link">Services</a></li>
+        <li><a href="#work" class="nav-link">Work</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- ══════════════════════════════ HERO SECTION ══════════════════════════════ -->
+  <section id="home" class="hero-section">
+    <div class="hero-inner">
+
+      <!-- LEFT: Avatar -->
+      <div class="hero-avatar-wrap" data-reveal="left">
+        <div class="avatar-fire-ring">
+          <div class="fire-orbit fire-orbit-1"></div>
+          <div class="fire-orbit fire-orbit-2"></div>
+          <div class="fire-orbit fire-orbit-3"></div>
+          <div class="avatar-frame">
+            <img
+              src="avatar.jpg"
+              alt="PHROX DEV Avatar"
+              class="avatar-img"
+              id="avatar-img"
+            />
+            <div class="avatar-scan-line"></div>
+            <div class="avatar-corner tl"></div>
+            <div class="avatar-corner tr"></div>
+            <div class="avatar-corner bl"></div>
+            <div class="avatar-corner br"></div>
+          </div>
+          <div class="fire-particle-field" id="fire-particles"></div>
+        </div>
+        <div class="avatar-badge">FRONTEND ENGINEER</div>
+      </div>
+
+      <!-- RIGHT: Text -->
+      <div class="hero-text-wrap" data-reveal="right">
+        <p class="hero-eyebrow">// AVAILABLE FOR WORK</p>
+        <h1 class="hero-title">
+          <span class="title-line">PHROX</span>
+          <span class="title-line accent-cyan">DEV</span>
+        </h1>
+        <p class="hero-subtitle">
+          CREATING UNIQUE DIGITAL EXPERIENCES<br/>
+          AT <span class="highlight-fire">PIXEL PERFECT</span> SPEED
+        </p>
+        <p class="hero-desc">
+          Cyberpunk-grade frontend engineering. Three.js immersive 3D interfaces,
+          blazing performance, and UI that doesn't look like anyone else's.
+        </p>
+        <div class="hero-cta-group">
+          <a href="#contact" class="btn btn-primary">
+            <span>HIRE ME</span>
+            <svg viewBox="0 0 24 24" fill="none"><path d="M5 12H19M13 6L19 12L13 18" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </a>
+          <a href="#work" class="btn btn-outline">MY WORK</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat"><span class="stat-num" data-count="50">0</span><span>+</span><p>Projects</p></div>
+          <div class="stat-divider"></div>
+          <div class="stat"><span class="stat-num" data-count="3">0</span><span>+</span><p>Years XP</p></div>
+          <div class="stat-divider"></div>
+          <div class="stat"><span class="stat-num" data-count="100">0</span><span>%</span><p>Satisfaction</p></div>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- Scroll indicator -->
+    <div class="scroll-indicator">
+      <div class="scroll-mouse">
+        <div class="scroll-dot"></div>
+      </div>
+      <span>SCROLL</span>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════ BIO & SKILLS SECTION ══════════════════════════════ -->
+  <section id="work" class="bio-section">
+    <div class="section-inner">
+      <div class="section-header" data-reveal="up">
+        <p class="section-eyebrow">// WHO I AM</p>
+        <h2 class="section-title">BIO <span class="accent-fire">&</span> SKILLS</h2>
+      </div>
+
+      <div class="bio-grid">
+        <div class="bio-text glass-card" data-reveal="left">
+          <p>
+            Premium Frontend Engineer &amp; UI/UX Specialist. I don't just build templates;
+            I craft <strong>unique digital experiences</strong>. From advanced scroll animations
+            to responsive 3D web interfaces using Three.js, I help brands stand out with
+            jaw-dropping, fast, and modern websites.
+          </p>
+          <p>
+            Every pixel is intentional. Every interaction is engineered. The gap between
+            a good website and a <span class="accent-cyan">legendary one</span> is exactly
+            where I operate.
+          </p>
+          <div class="bio-tags">
+            <span class="tag">Performance-First</span>
+            <span class="tag">3D Web</span>
+            <span class="tag">Scroll Magic</span>
+            <span class="tag">Cyberpunk UI</span>
+          </div>
+        </div>
+
+        <div class="skills-grid" data-reveal="right">
+          <div class="skill-badge">
+            <div class="skill-icon html5">
+              <svg viewBox="0 0 32 32" xmlns="http://www.w3.org/2000/svg"><path d="M5.902 27.201L3.655 2h24.69l-2.25 25.197L15.985 30z" fill="#e44d26"/><path d="M16 27.858l8.17-2.265 1.922-21.532H16z" fill="#f16529"/><path d="M16 13.407h-4.09l-.282-3.165H16V7.151H8.25l.074.83.759 8.517H16zm0 8.027l-.014.004-3.442-.929-.22-2.465H9.221l.433 4.852 6.332 1.758.014-.004z" fill="#ebebeb"/><path d="M15.989 13.407v3.091h3.806l-.358 4.009-3.448.93v3.216l6.337-1.757.046-.522.726-8.137.075-.83zm0-6.256v3.091h7.466l.062-.694.141-1.567.074-.83z" fill="#fff"/></svg>
+            </div>
+            <span>HTML5</span>
+          </div>
+
+          <div class="skill-badge">
+            <div class="skill-icon css3">
+              <svg viewBox="0 0 32 32" xmlns="http://www.w3.org/2000/svg"><path d="M5.902 27.201L3.656 2h24.688l-2.249 25.197L15.985 30z" fill="#1572b6"/><path d="M16 27.858l8.17-2.265 1.922-21.532H16z" fill="#33a9dc"/><path d="M16 13.191h4.09l.282-3.165H16V6.935H23.75l-.074.806-.713 8.541H16zm0 8.027l-.014.004-3.442-.93-.22-2.464H9.22l.433 4.831 6.332 1.780.014-.004z" fill="#fff"/><path d="M16 13.191v3.091H12.31l-.356-3.991-.048-.548H16zm0 2.026H9.957l.074.83.714 8.522.028.326L16 26.215V21.2l-3.448-.93.358-4.053z" fill="#ebebeb"/></svg>
+            </div>
+            <span>CSS3</span>
+          </div>
+
+          <div class="skill-badge">
+            <div class="skill-icon js">
+              <svg viewBox="0 0 32 32" xmlns="http://www.w3.org/2000/svg"><path d="M2 2h28v28H2z" fill="#f7df1e"/><path d="M20.809 23.875a2.866 2.866 0 0 0 2.6 1.6c1.09 0 1.787-.545 1.787-1.3 0-.9-.716-1.222-1.916-1.747l-.658-.282c-1.9-.809-3.16-1.822-3.16-3.964 0-1.973 1.5-3.476 3.853-3.476a3.889 3.889 0 0 1 3.742 2.107L25.5 17.93a1.79 1.79 0 0 0-1.7-1.073 1.146 1.146 0 0 0-1.26 1.073c0 .75.463 1.054 1.534 1.518l.658.282c2.239.959 3.5 1.938 3.5 4.138 0 2.371-1.861 3.668-4.36 3.668a5.055 5.055 0 0 1-4.773-2.686zm-9.295.228c.439.777.836 1.435 1.782 1.435.909 0 1.482-.356 1.482-1.737V14.77h2.613v9.066c0 2.861-1.676 4.16-4.126 4.16A4.279 4.279 0 0 1 9.12 25.45z"/></svg>
+            </div>
+            <span>JavaScript</span>
+          </div>
+
+          <div class="skill-badge">
+            <div class="skill-icon threejs">
+              <svg viewBox="0 0 32 32" xmlns="http://www.w3.org/2000/svg"><path d="M16 2L2 28h28z" fill="none" stroke="#00f3ff" stroke-width="1.5"/><circle cx="16" cy="10" r="2" fill="#00f3ff"/><circle cx="9" cy="22" r="2" fill="#ff4500"/><circle cx="23" cy="22" r="2" fill="#ff4500"/><line x1="16" y1="10" x2="9" y2="22" stroke="rgba(0,243,255,0.5)" stroke-width="1"/><line x1="16" y1="10" x2="23" y2="22" stroke="rgba(0,243,255,0.5)" stroke-width="1"/><line x1="9" y1="22" x2="23" y2="22" stroke="rgba(255,69,0,0.5)" stroke-width="1"/></svg>
+            </div>
+            <span>Three.js</span>
+          </div>
+
+          <div class="skill-badge">
+            <div class="skill-icon react">
+              <svg viewBox="0 0 32 32" xmlns="http://www.w3.org/2000/svg"><circle cx="16" cy="16" r="2.5" fill="#61dafb"/><ellipse cx="16" cy="16" rx="12" ry="5" fill="none" stroke="#61dafb" stroke-width="1.5"/><ellipse cx="16" cy="16" rx="12" ry="5" fill="none" stroke="#61dafb" stroke-width="1.5" transform="rotate(60 16 16)"/><ellipse cx="16" cy="16" rx="12" ry="5" fill="none" stroke="#61dafb" stroke-width="1.5" transform="rotate(120 16 16)"/></svg>
+            </div>
+            <span>React</span>
+          </div>
+
+          <div class="skill-badge">
+            <div class="skill-icon gsap">
+              <svg viewBox="0 0 32 32" xmlns="http://www.w3.org/2000/svg"><rect x="2" y="2" width="28" height="28" rx="4" fill="#0a0505" stroke="#88ce02" stroke-width="1.5"/><text x="16" y="21" text-anchor="middle" fill="#88ce02" font-size="10" font-weight="bold" font-family="monospace">GSAP</text></svg>
+            </div>
+            <span>GSAP</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════ SERVICES SECTION ══════════════════════════════ -->
+  <section id="services" class="services-section">
+    <div class="section-inner">
+      <div class="section-header" data-reveal="up">
+        <p class="section-eyebrow">// WHAT I BUILD</p>
+        <h2 class="section-title">SERVICES</h2>
+      </div>
+
+      <div class="services-grid">
+
+        <!-- Card 1 -->
+        <div class="service-card glass-card" data-reveal="up" data-delay="0">
+          <div class="card-glow card-glow-cyan"></div>
+          <div class="service-icon-wrap">
+            <svg class="service-icon" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M24 4L4 16V32L24 44L44 32V16L24 4Z" stroke="#00f3ff" stroke-width="1.5" fill="none"/>
+              <path d="M24 4V44M4 16L24 28L44 16" stroke="#00f3ff" stroke-width="1" opacity="0.4"/>
+              <circle cx="24" cy="24" r="5" fill="#00f3ff" opacity="0.2"/>
+              <circle cx="24" cy="24" r="2" fill="#00f3ff"/>
+            </svg>
+          </div>
+          <span class="card-number">01</span>
+          <h3>3D WEBSITES</h3>
+          <p>High-performance, interactive, immersive web experiences built with Three.js. Environments that pull users in and never let go.</p>
+          <div class="card-arrow">
+            <svg viewBox="0 0 24 24" fill="none"><path d="M7 17L17 7M17 7H7M17 7V17" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </div>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="service-card glass-card service-card-featured" data-reveal="up" data-delay="150">
+          <div class="card-glow card-glow-fire"></div>
+          <div class="service-icon-wrap">
+            <svg class="service-icon" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <rect x="4" y="10" width="18" height="12" rx="2" stroke="#ff4500" stroke-width="1.5"/>
+              <rect x="26" y="10" width="18" height="12" rx="2" stroke="#ff4500" stroke-width="1.5"/>
+              <rect x="14" y="28" width="20" height="12" rx="2" stroke="#ff4500" stroke-width="1.5"/>
+              <line x1="13" y1="22" x2="24" y2="28" stroke="#ff4500" stroke-width="1" opacity="0.5"/>
+              <line x1="35" y1="22" x2="24" y2="28" stroke="#ff4500" stroke-width="1" opacity="0.5"/>
+            </svg>
+          </div>
+          <span class="card-number">02</span>
+          <h3>CUSTOM COMPONENT DEVELOPMENT</h3>
+          <p>Blazing fast, clean architecture code. Reusable, scalable components engineered with surgical precision and zero bloat.</p>
+          <div class="card-arrow">
+            <svg viewBox="0 0 24 24" fill="none"><path d="M7 17L17 7M17 7H7M17 7V17" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </div>
+        </div>
+
+        <!-- Card 3 -->
+        <div class="service-card glass-card" data-reveal="up" data-delay="300">
+          <div class="card-glow card-glow-cyan"></div>
+          <div class="service-icon-wrap">
+            <svg class="service-icon" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <rect x="4" y="6" width="40" height="30" rx="3" stroke="#00f3ff" stroke-width="1.5"/>
+              <path d="M4 36H44M16 42H32" stroke="#00f3ff" stroke-width="1.5" stroke-linecap="round"/>
+              <rect x="12" y="14" width="10" height="10" rx="1" fill="#00f3ff" opacity="0.2" stroke="#00f3ff" stroke-width="1"/>
+              <line x1="26" y1="14" x2="38" y2="14" stroke="#00f3ff" stroke-width="1.5" stroke-linecap="round" opacity="0.6"/>
+              <line x1="26" y1="19" x2="34" y2="19" stroke="#00f3ff" stroke-width="1.5" stroke-linecap="round" opacity="0.4"/>
+              <line x1="26" y1="24" x2="36" y2="24" stroke="#00f3ff" stroke-width="1.5" stroke-linecap="round" opacity="0.4"/>
+            </svg>
+          </div>
+          <span class="card-number">03</span>
+          <h3>UI/UX DESIGN DEVELOPMENT</h3>
+          <p>Pixel-perfect responsive web application translations. Design systems, interaction patterns, and interfaces that feel inevitable.</p>
+          <div class="card-arrow">
+            <svg viewBox="0 0 24 24" fill="none"><path d="M7 17L17 7M17 7H7M17 7V17" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════ CONTACT / FOOTER ══════════════════════════════ -->
+  <section id="contact" class="contact-section">
+    <div class="section-inner">
+      <div class="contact-inner" data-reveal="up">
+
+        <div class="contact-glow-bg"></div>
+
+        <p class="section-eyebrow">// LET'S BUILD SOMETHING IMPOSSIBLE</p>
+        <h2 class="contact-headline">
+          Connect with the<br/>
+          <span class="accent-cyan">'Genius'</span> Developer
+        </h2>
+        <p class="contact-desc">
+          Got a project that demands extraordinary? I'm ready.<br/>
+          No template answers. No off-the-shelf solutions.
+        </p>
+
+        <div class="social-links">
+          <!-- X / Twitter -->
+          <a href="https://x.com/phrox_shadow" target="_blank" rel="noopener noreferrer" class="social-link social-x">
+            <div class="social-icon-wrap">
+              <svg viewBox="0 0 24 24" fill="currentColor" xmlns="http://www.w3.org/2000/svg">
+                <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-4.714-6.231-5.401 6.231H2.74l7.73-8.835L1.254 2.25H8.08l4.253 5.622 5.911-5.622zm-1.161 17.52h1.833L7.084 4.126H5.117z"/>
+              </svg>
+            </div>
+            <div class="social-info">
+              <span class="social-platform">X (Twitter)</span>
+              <span class="social-handle">@phrox_shadow</span>
+            </div>
+            <div class="social-arrow">↗</div>
+          </a>
+
+          <!-- GitHub -->
+          <a href="https://github.com/yabumancpp-cell" target="_blank" rel="noopener noreferrer" class="social-link social-gh">
+            <div class="social-icon-wrap">
+              <svg viewBox="0 0 24 24" fill="currentColor" xmlns="http://www.w3.org/2000/svg">
+                <path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0 1 12 6.844a9.59 9.59 0 0 1 2.504.337c1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0 0 22 12.017C22 6.484 17.522 2 12 2z"/>
+              </svg>
+            </div>
+            <div class="social-info">
+              <span class="social-platform">GitHub</span>
+              <span class="social-handle">yabumancpp-cell</span>
+            </div>
+            <div class="social-arrow">↗</div>
+          </a>
+        </div>
+
+        <div class="contact-divider"></div>
+
+        <div class="footer-bottom">
+          <span class="footer-logo">PHROX DEV</span>
+          <span class="footer-copy">© 2025 — Engineered with precision & fire.</span>
+          <span class="footer-status"><span class="status-dot"></span>Available for hire</span>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- THREE.JS CDN -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
